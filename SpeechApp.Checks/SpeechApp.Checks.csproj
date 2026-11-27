@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Speech" Version="10.0.14" />
+    <Compile Include="../SpeechApp/SpeechInput.cs" Link="SpeechInput.cs" />
+    <Compile Include="../SpeechApp/SpeechOutput.cs" Link="SpeechOutput.cs" />
+  </ItemGroup>
+</Project>
